@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "vietnam-job-site",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["serve", "/Users/kabu/Desktop/vietnam-job-site", "-l", "3456"],
+      "port": 3456
+    }
+  ]
+}
